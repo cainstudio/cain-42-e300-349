@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e307.verify.v1\", \"checks\": 126, \"passed\": 126, \"failed\": [], \"verdict\": \"BUDGETED_ANCHORING_SUPPORTED\"}",
+ "passed": true
+}

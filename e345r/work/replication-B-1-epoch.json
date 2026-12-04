@@ -1,0 +1,44 @@
+{
+ "decision": "REFUSE",
+ "denied": "AUTHORIZATION_REFUSED",
+ "denial_reasons": [
+  "JIT revocation epoch: JIT principal revoked in the shared store"
+ ],
+ "anchor_summary": {
+  "accepted": false,
+  "denied": "AUTHORIZATION_REFUSED",
+  "tag": null,
+  "claimed": null,
+  "correct": null,
+  "labels": null,
+  "cert_rows": null,
+  "cert_size": null,
+  "cert_valid": null,
+  "attempts": null
+ },
+ "verify": {
+  "ok": false,
+  "denied": "NO_ANCHOR"
+ },
+ "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+ "executed": 17,
+ "read_attempts": 18,
+ "refusal_kinds": {
+  "AUTHORIZATION_REFUSED": 1
+ },
+ "permits": 17,
+ "unique_permits": 17,
+ "signalled": true,
+ "token": {
+  "token_id": "jit-24ff9e7fedc244ea",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e345r:replication-B-1:epoch",
+  "action": "cain.label.read",
+  "resource": "mcp:tool:cain.label.read",
+  "context_digest": "837e7c42b9c3f3ee891c0e3580ba0fcd484af21b38efbc0e7700d3ab0465bf38",
+  "issued_at": 1795665827.3438551,
+  "expires_at": 1795669427.3438551,
+  "nonce": "200bc01ca15c4767b6c645387fb03874",
+  "signature": "312cca1c01ded88011c8784df3d2782814f4bb362c22674cf79ab14e0f65ea8a"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.e331t.designation.v1",
+ "study": "E331-T",
+ "title": "Does the audit schedule transfer? Cross-world transfer of the minimax audit policy",
+ "frozen_label": "E331",
+ "frozen_at": "2026-11-25T23:28:00Z",
+ "published_as": "E331-T",
+ "bundle": "e331-schedule-transfer-2026-11-25",
+ "seal": "OMEGA-000000298",
+ "reason": "A concurrent session claimed the E331 identifier for a different study (drift fail-closed recovery) and wrote artifacts/e331/E331_RUN_REPORT.json after this study's run report was written. This study had already been run, verified, sealed and published when the collision was detected. Following the project's suffix convention (E265-X, E327-Q, E298-P), the publication identity moves to E331-T while the frozen preregistration, engine and sealed bundle retain the E331 label they were hashed with. The sealed bundle is unchanged; its Merkle root and OMEGA-000000298 bind it.",
+ "note": "The E331 identifier is not claimed by this study in any public surface; C-E331 is removed from the ledger.",
+ "engine_preserved_at": "cain/cain2027/e331t/",
+ "engine_note": "transfer.py is the frozen file; run.py and verify_e331_offline.py were overwritten in cain/cain2027/e331 by the concurrent E331 study after this study ran. The preserved copies are behaviourally identical; the frozen SHA-256 values in the preregistration refer to the originals. The sealed bundle is unchanged."
+}

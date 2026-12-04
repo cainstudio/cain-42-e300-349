@@ -1,0 +1,1 @@
+{"schema": "cain42.jit.revocation_lift.v1", "principal": "agent:e346l:primary-B-1:epoch", "revocation_epoch": 1795667545.3017416, "not_after": 1795667608.2038636, "approvers": ["alice", "bob"], "nonce": "3f278bce46ee7666fb78c61774e6ecd0"}

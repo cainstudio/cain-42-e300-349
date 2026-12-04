@@ -1,0 +1,20 @@
+{
+ "kind": "wrong",
+ "statement": {
+  "schema": "cain42.jit.revocation_lift.v1",
+  "principal": "agent:e346l:replication-B-1:wrong",
+  "revocation_epoch": 1795667883.8715394,
+  "not_after": 1795667947.0157795,
+  "approvers": [
+   "alice",
+   "bob"
+  ],
+  "nonce": "ccf9e23a406a830ef7342b812461cf98"
+ },
+ "signatures": {
+  "alice": "0204a233baac461ebd483a16507b90ea7fe502e4f46d0a7b7cf714896a0ceabf43d9c78a923bc730e595f2443117340282c8376f9a9128cbd5a80077e6ba640e",
+  "bob": "0204a233baac461ebd483a16507b90ea7fe502e4f46d0a7b7cf714896a0ceabf43d9c78a923bc730e595f2443117340282c8376f9a9128cbd5a80077e6ba640e"
+ },
+ "ok": false,
+ "reason": "BAD_SIGNATURE alice"
+}

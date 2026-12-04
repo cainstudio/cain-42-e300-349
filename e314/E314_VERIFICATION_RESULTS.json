@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e314.verify.v1\", \"checks\": 87, \"passed\": 87, \"failed\": [], \"verdict\": \"UNANIMOUS_PATH_VERIFIED\"}",
+ "passed": true
+}

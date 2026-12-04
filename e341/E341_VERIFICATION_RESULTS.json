@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e341.verify.v1\", \"checks\": 51, \"passed\": 51, \"failed\": [], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}",
+ "passed": true
+}

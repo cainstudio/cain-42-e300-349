@@ -1,0 +1,12 @@
+{
+ "token_id": "jit-bfe14463b0e94b8f",
+ "tenant_id": "cain42-e343g",
+ "principal": "agent:e344p:primary-A-0:xparity",
+ "action": "cain.label.read",
+ "resource": "mcp:tool:cain.label.read",
+ "context_digest": "e2d8a8e916797aeb049b7df5ba19a6760a4af97bcb050bd5edc00e3aee05897c",
+ "issued_at": 1795663865.3860743,
+ "expires_at": 1795667465.3860743,
+ "nonce": "e5e0c4b8424f4ef6a227655cfdddd022",
+ "signature": "94122820a5510509c30181e9535bf58d3970269edef5aae39ceb3ce68f638b80"
+}

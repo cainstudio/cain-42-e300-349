@@ -1,0 +1,5 @@
+{
+ "decision": "DENIED",
+ "reason": "JIT revocation epoch: JIT principal revoked in the shared store",
+ "revoked": true
+}

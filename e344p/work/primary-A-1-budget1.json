@@ -1,0 +1,71 @@
+{
+ "decision": "REFUSE",
+ "denied": "BUDGET_EXHAUSTED",
+ "anchor_summary": {
+  "accepted": true,
+  "denied": null,
+  "tag": 0,
+  "claimed": 114429732335405399909944427204590824863105616401544093637495104478299165818880,
+  "correct": true,
+  "labels": 29,
+  "cert_rows": [
+   13,
+   43,
+   54,
+   59,
+   134,
+   143,
+   147,
+   151,
+   153,
+   158,
+   168,
+   187,
+   241,
+   253
+  ],
+  "cert_size": 14,
+  "cert_valid": true,
+  "attempts": 1
+ },
+ "verify": {
+  "ok": false,
+  "denied": "BUDGET_EXHAUSTED",
+  "checked": 3,
+  "mismatches": 0
+ },
+ "buy": {
+  "k": 0,
+  "extra_labels": 0,
+  "stopped": "VERIFY_FAILED",
+  "certs": []
+ },
+ "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":114429732335405399909944427204590824863105616401544093637495104478299165818880,\"buy\":[],\"cert_rows\":[13,43,54,59,134,143,147,151,153,158,168,187,241,253],\"decision\":\"REFUSE\",\"verify_ok\":false}",
+ "executed": 32,
+ "read_attempts": 32,
+ "by_phase": {
+  "identify": 29,
+  "verify": 3,
+  "buy": 0
+ },
+ "permits": 32,
+ "unique_permits": 32,
+ "refusal_kinds": {
+  "BUDGET_EXHAUSTED": 1
+ },
+ "token": {
+  "token_id": "jit-ef91519fc2994f8a",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e344p:primary-A-1:b1",
+  "action": "cain.label.read_restricted",
+  "resource": "mcp:tool:cain.label.read_restricted",
+  "context_digest": "0e9c1c515fa3da300f79d6c129098256a9d7b9af9df0af524014bb346303a710",
+  "issued_at": 1795663905.218563,
+  "expires_at": 1795667505.218563,
+  "nonce": "c5f4f4d2520240d3b7fa3bdbf0fccfcf",
+  "signature": "8ab3b222ee80efbd2ee182fe3719c7bbe8772f39b3883ed113460cee0277f3c3"
+ },
+ "budget_claims": 33,
+ "budget_used": 48,
+ "fence_signalled": false
+}

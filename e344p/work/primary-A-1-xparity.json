@@ -1,0 +1,133 @@
+{
+ "decision": "ACCEPT",
+ "denied": null,
+ "anchor_summary": {
+  "accepted": true,
+  "denied": null,
+  "tag": 0,
+  "claimed": 114429732335405399909944427204590824863105616401544093637495104478299165818880,
+  "correct": true,
+  "labels": 29,
+  "cert_rows": [
+   13,
+   43,
+   54,
+   59,
+   134,
+   143,
+   147,
+   151,
+   153,
+   158,
+   168,
+   187,
+   241,
+   253
+  ],
+  "cert_size": 14,
+  "cert_valid": true,
+  "attempts": 1
+ },
+ "verify": {
+  "ok": true,
+  "denied": null,
+  "checked": 14,
+  "mismatches": 0
+ },
+ "buy": {
+  "k": 4,
+  "extra_labels": 53,
+  "stopped": null,
+  "certs": [
+   [
+    13,
+    43,
+    54,
+    59,
+    134,
+    143,
+    147,
+    151,
+    153,
+    158,
+    168,
+    187,
+    241,
+    253
+   ],
+   [
+    50,
+    53,
+    99,
+    101,
+    127,
+    145,
+    159,
+    161,
+    185,
+    207,
+    214,
+    224,
+    238,
+    243,
+    245
+   ],
+   [
+    86,
+    105,
+    122,
+    126,
+    137,
+    177,
+    178,
+    228,
+    229,
+    230,
+    244,
+    251
+   ],
+   [
+    58,
+    87,
+    110,
+    119,
+    138,
+    141,
+    199,
+    201,
+    219,
+    237,
+    240,
+    249,
+    250,
+    252
+   ]
+  ]
+ },
+ "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":114429732335405399909944427204590824863105616401544093637495104478299165818880,\"buy\":[[13,43,54,59,134,143,147,151,153,158,168,187,241,253],[50,53,99,101,127,145,159,161,185,207,214,224,238,243,245],[86,105,122,126,137,177,178,228,229,230,244,251],[58,87,110,119,138,141,199,201,219,237,240,249,250,252]],\"cert_rows\":[13,43,54,59,134,143,147,151,153,158,168,187,241,253],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+ "executed": 96,
+ "read_attempts": 96,
+ "by_phase": {
+  "identify": 29,
+  "verify": 14,
+  "buy": 53
+ },
+ "permits": 96,
+ "unique_permits": 96,
+ "refusal_kinds": {},
+ "token": {
+  "token_id": "jit-66aef31624894f22",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e344p:primary-A-1:xparity",
+  "action": "cain.label.read_restricted",
+  "resource": "mcp:tool:cain.label.read_restricted",
+  "context_digest": "0e9c1c515fa3da300f79d6c129098256a9d7b9af9df0af524014bb346303a710",
+  "issued_at": 1795663889.931451,
+  "expires_at": 1795667489.931451,
+  "nonce": "9573adbaf15f4d299ca7e0ed241635ef",
+  "signature": "981552eda63d1ca23840fa9b201fb7d786e8e7524ec0d71b43e6497d6552fbfe"
+ },
+ "budget_claims": null,
+ "budget_used": null,
+ "fence_signalled": false
+}

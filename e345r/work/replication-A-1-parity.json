@@ -1,0 +1,58 @@
+{
+ "decision": "ACCEPT",
+ "denied": null,
+ "denial_reasons": [],
+ "anchor_summary": {
+  "accepted": true,
+  "denied": null,
+  "tag": 0,
+  "claimed": 92633671389768706510524007704142887211670985239756256452418622483296260456448,
+  "correct": true,
+  "labels": 34,
+  "cert_rows": [
+   15,
+   26,
+   42,
+   51,
+   68,
+   70,
+   182,
+   186,
+   195,
+   206,
+   223,
+   231,
+   235,
+   241,
+   242
+  ],
+  "cert_size": 15,
+  "cert_valid": true,
+  "attempts": 1
+ },
+ "verify": {
+  "ok": true,
+  "denied": null,
+  "checked": 15,
+  "mismatches": 0
+ },
+ "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":92633671389768706510524007704142887211670985239756256452418622483296260456448,\"buy\":[[15,68,70,75,182,186,206,210,221,223,231,241,242,254],[6,26,42,57,74,87,93,112,139,150,164,179,190,195,220,226,235,237],[11,17,51,66,73,83,101,147,157,159,163,192,198,202,218,230,243,249],[18,58,79,82,92,142,158,166,203,222,227,232,234,239]],\"cert_rows\":[15,26,42,51,68,70,182,186,195,206,223,231,235,241,242],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+ "executed": 95,
+ "read_attempts": 95,
+ "refusal_kinds": {},
+ "permits": 95,
+ "unique_permits": 95,
+ "signalled": false,
+ "token": {
+  "token_id": "jit-b06a9ce06bd44b36",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e345r:replication-A-1:parity",
+  "action": "cain.label.read_restricted",
+  "resource": "mcp:tool:cain.label.read_restricted",
+  "context_digest": "c7ff20238f2d117182f4f6c89b4490b8001fccdcc13e00bb942eedc87b1b692a",
+  "issued_at": 1795665776.801747,
+  "expires_at": 1795669376.801747,
+  "nonce": "f753a1956f424ee6a1c82f2ccdc27406",
+  "signature": "884db2212997b6ad7dfbe006d0214a8d0a395e5d2df9da998f56edd3db37f59c"
+ }
+}

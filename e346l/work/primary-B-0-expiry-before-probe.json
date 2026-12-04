@@ -1,0 +1,5 @@
+{
+ "decision": "ALLOW",
+ "reason": "Authorized under deterministic local baseline (action is allowlisted).",
+ "revoked": false
+}

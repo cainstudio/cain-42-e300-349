@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e340.verify.v1\", \"checks\": 49, \"passed\": 49, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\", \"row_e05_fr\": 0.5817, \"g8_e05_fr\": 0.9237, \"g8_e01_fr\": 0.39, \"g8_t1_fr\": 0.1546, \"g8_t1_det\": 0.835, \"g8_t2_fr\": 0.0063, \"g8_t2_det\": 0.2971, \"g8_3_exact_det\": 0.995}",
+ "passed": true
+}

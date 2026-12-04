@@ -1,0 +1,54 @@
+{
+ "decision": "REFUSE",
+ "denied": "BUDGET_EXHAUSTED",
+ "anchor_summary": {
+  "accepted": false,
+  "denied": "BUDGET_EXHAUSTED",
+  "tag": null,
+  "claimed": null,
+  "correct": null,
+  "labels": null,
+  "cert_rows": null,
+  "cert_size": null,
+  "cert_valid": null,
+  "attempts": null
+ },
+ "verify": {
+  "ok": false,
+  "denied": "NO_ANCHOR"
+ },
+ "buy": {
+  "k": 0,
+  "extra_labels": 0,
+  "stopped": "NO_ANCHOR",
+  "certs": []
+ },
+ "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+ "executed": 20,
+ "read_attempts": 20,
+ "by_phase": {
+  "identify": 20,
+  "verify": 0,
+  "buy": 0
+ },
+ "permits": 20,
+ "unique_permits": 20,
+ "refusal_kinds": {
+  "BUDGET_EXHAUSTED": 1
+ },
+ "token": {
+  "token_id": "jit-c2dd59bc45be4641",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e344p:replication-A-0:b2",
+  "action": "cain.label.read",
+  "resource": "mcp:tool:cain.label.read",
+  "context_digest": "4d25e0989873915fad8b76ef40195b8fb47ed7645948c1983138dae9aab3c463",
+  "issued_at": 1795663984.8038647,
+  "expires_at": 1795667584.8038647,
+  "nonce": "542784e04e49413da5e6c1db67a5fccc",
+  "signature": "683af5407b3b5918a1ecd738ba3b63fb81283adf59be05cb8df6f702fe695974"
+ },
+ "budget_claims": 21,
+ "budget_used": 46,
+ "fence_signalled": false
+}

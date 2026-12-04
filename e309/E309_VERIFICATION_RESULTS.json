@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e309.verify.v1\", \"checks\": 78, \"passed\": 78, \"failed\": [], \"verdict\": \"CROSS_RULE_RESOLUTION_SUPPORTED\"}",
+ "passed": true
+}

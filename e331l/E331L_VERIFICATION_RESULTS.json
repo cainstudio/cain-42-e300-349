@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e331l.verify.v1\", \"checks\": 43, \"passed\": 43, \"failed\": [], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}",
+ "passed": true
+}

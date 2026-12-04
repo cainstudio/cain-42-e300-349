@@ -1,0 +1,127 @@
+{
+ "decision": "ACCEPT",
+ "denied": null,
+ "anchor_summary": {
+  "accepted": true,
+  "denied": null,
+  "tag": 0,
+  "claimed": 115650739313653580309856283946437606426297483951374832361090822492457491496960,
+  "correct": true,
+  "labels": 32,
+  "cert_rows": [
+   95,
+   115,
+   127,
+   139,
+   141,
+   162,
+   180,
+   183,
+   213,
+   223,
+   245,
+   249
+  ],
+  "cert_size": 12,
+  "cert_valid": true,
+  "attempts": 1
+ },
+ "verify": {
+  "ok": true,
+  "denied": null,
+  "checked": 12,
+  "mismatches": 0
+ },
+ "buy": {
+  "k": 4,
+  "extra_labels": 48,
+  "stopped": null,
+  "certs": [
+   [
+    95,
+    115,
+    127,
+    139,
+    141,
+    169,
+    180,
+    183,
+    213,
+    223,
+    224,
+    242,
+    245,
+    249
+   ],
+   [
+    77,
+    99,
+    103,
+    153,
+    188,
+    193,
+    199,
+    205,
+    227,
+    230,
+    240,
+    244,
+    247
+   ],
+   [
+    39,
+    61,
+    109,
+    143,
+    151,
+    162,
+    165,
+    166,
+    221,
+    238,
+    241,
+    251
+   ],
+   [
+    31,
+    38,
+    45,
+    49,
+    55,
+    150,
+    154,
+    157,
+    158,
+    176,
+    187,
+    226
+   ]
+  ]
+ },
+ "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":115650739313653580309856283946437606426297483951374832361090822492457491496960,\"buy\":[[95,115,127,139,141,169,180,183,213,223,224,242,245,249],[77,99,103,153,188,193,199,205,227,230,240,244,247],[39,61,109,143,151,162,165,166,221,238,241,251],[31,38,45,49,55,150,154,157,158,176,187,226]],\"cert_rows\":[95,115,127,139,141,162,180,183,213,223,245,249],\"decision\":\"ACCEPT\",\"verify_ok\":true}",
+ "executed": 92,
+ "read_attempts": 92,
+ "by_phase": {
+  "identify": 32,
+  "verify": 12,
+  "buy": 48
+ },
+ "permits": 92,
+ "unique_permits": 92,
+ "refusal_kinds": {},
+ "token": {
+  "token_id": "jit-d054d72f39a84f09",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e344p:replication-A-0:xparity",
+  "action": "cain.label.read",
+  "resource": "mcp:tool:cain.label.read",
+  "context_digest": "4d25e0989873915fad8b76ef40195b8fb47ed7645948c1983138dae9aab3c463",
+  "issued_at": 1795663968.7529912,
+  "expires_at": 1795667568.7529912,
+  "nonce": "c98778a90fda447891faadac73291efb",
+  "signature": "e817520ad594120e240efc05d1ead8d9c60ceac372c7beecd9b23c3daa88c4ba"
+ },
+ "budget_claims": null,
+ "budget_used": null,
+ "fence_signalled": false
+}

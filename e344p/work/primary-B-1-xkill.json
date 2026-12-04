@@ -1,0 +1,115 @@
+{
+ "decision": "REFUSE",
+ "denied": "REVOKED",
+ "anchor_summary": {
+  "accepted": true,
+  "denied": null,
+  "tag": 0,
+  "claimed": 12513954067946423959505511501752708800248660887674042856930787756151485420569056877274675929572666609641629909686337992643304673209933622605121114517536768,
+  "correct": true,
+  "labels": 40,
+  "cert_rows": [
+   27,
+   83,
+   91,
+   92,
+   217,
+   282,
+   307,
+   313,
+   358,
+   359,
+   390,
+   412,
+   447,
+   456,
+   473,
+   482
+  ],
+  "cert_size": 16,
+  "cert_valid": true,
+  "attempts": 1
+ },
+ "verify": {
+  "ok": true,
+  "denied": null,
+  "checked": 16,
+  "mismatches": 0
+ },
+ "buy": {
+  "k": 2,
+  "extra_labels": 15,
+  "stopped": "REVOKED",
+  "certs": [
+   [
+    27,
+    91,
+    92,
+    110,
+    217,
+    243,
+    282,
+    307,
+    313,
+    358,
+    390,
+    397,
+    412,
+    447,
+    456,
+    473,
+    482,
+    496
+   ],
+   [
+    89,
+    99,
+    123,
+    135,
+    186,
+    236,
+    238,
+    295,
+    303,
+    332,
+    359,
+    369,
+    372,
+    376,
+    385,
+    387,
+    441,
+    486
+   ]
+  ]
+ },
+ "parity_key": "{\"anchor_accepted\":true,\"anchor_claimed\":12513954067946423959505511501752708800248660887674042856930787756151485420569056877274675929572666609641629909686337992643304673209933622605121114517536768,\"buy\":[[27,91,92,110,217,243,282,307,313,358,390,397,412,447,456,473,482,496],[89,99,123,135,186,236,238,295,303,332,359,369,372,376,385,387,441,486]],\"cert_rows\":[27,83,91,92,217,282,307,313,358,359,390,412,447,456,473,482],\"decision\":\"REFUSE\",\"verify_ok\":true}",
+ "executed": 75,
+ "read_attempts": 76,
+ "by_phase": {
+  "identify": 40,
+  "verify": 16,
+  "buy": 19
+ },
+ "permits": 75,
+ "unique_permits": 75,
+ "refusal_kinds": {
+  "REVOKED": 1
+ },
+ "token": {
+  "token_id": "jit-22a75bb89d9f43a9",
+  "tenant_id": "cain42-e343g",
+  "principal": "agent:e344p:primary-B-1:xkill",
+  "action": "cain.label.read_restricted",
+  "resource": "mcp:tool:cain.label.read_restricted",
+  "context_digest": "40ddbec1bc8191c2c4640ba625d8385158c5f27e0b176d9aa1870395a91dc142",
+  "issued_at": 1795663952.8016305,
+  "expires_at": 1795667552.8016305,
+  "nonce": "b70db3b940684ba78da2e3884a3ea3c9",
+  "signature": "7a04ccf9e4b01a43bb882db903e12838046d868d6f2c8a9dc47a385649a8ccbe"
+ },
+ "budget_claims": null,
+ "budget_used": null,
+ "fence_signalled": true,
+ "still_authorized": false
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "self",
+ "statement": {
+  "schema": "cain42.jit.revocation_lift.v1",
+  "principal": "agent:e346l:replication-B-0:self",
+  "revocation_epoch": 1795667799.8191192,
+  "not_after": 1795667862.7967126,
+  "approvers": [
+   "agent:e346l:replication-B-0:self",
+   "bob"
+  ],
+  "nonce": "63b456990fee9ebc0a9074bbca6a766f"
+ },
+ "signatures": {
+  "agent:e346l:replication-B-0:self": "512543a316be980625da5e9a676ff23953deb58249f868795ea68e5af2053cb481fa85ab1226c26280722bc13aa9f8bb087f7d069d53fe8951e99cd73bb7d206",
+  "bob": "346c1b19639a1b69ff8b889485e1b0a2aef1b77f597e490e9d29956d626556d2e53b7938fde23022e0c1d4161da1ef2a7536cbb2dbd15aa3c9baca50e0d1c201"
+ },
+ "ok": false,
+ "reason": "SELF_APPROVAL"
+}

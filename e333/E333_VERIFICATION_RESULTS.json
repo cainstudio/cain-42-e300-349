@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\n \"schema\": \"cain42.e333.verification.v1\",\n \"evolution\": \"E333\",\n \"checks\": 40,\n \"passed\": 40,\n \"failed\": [],\n \"verdict\": \"TRANSITION_CLOSURE_CERTIFICATE_SUPPORTED\",\n \"merkle_root\": \"16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c\"\n}",
+ "passed": true
+}

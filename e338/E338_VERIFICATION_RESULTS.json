@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e338.verify.v1\", \"checks\": 44, \"passed\": 44, \"failed\": [], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}",
+ "passed": true
+}

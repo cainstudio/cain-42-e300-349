@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e342.verify.v1\", \"checks\": 48, \"passed\": 48, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}",
+ "passed": true
+}

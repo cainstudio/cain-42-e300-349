@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\"schema\": \"cain42.e331.verify.v1\", \"checks\": 47, \"passed\": 47, \"failed\": [], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}",
+ "passed": true
+}

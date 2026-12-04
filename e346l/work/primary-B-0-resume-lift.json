@@ -1,0 +1,27 @@
+{
+ "kind": "ok",
+ "statement": {
+  "schema": "cain42.jit.revocation_lift.v1",
+  "principal": "agent:e346l:primary-B-0:resume",
+  "revocation_epoch": 1795667373.7564824,
+  "not_after": 1795667436.6600494,
+  "approvers": [
+   "alice",
+   "bob"
+  ],
+  "nonce": "bc351784f66fc2d5cecc0fb26ef3c431"
+ },
+ "signatures": {
+  "alice": "d87349d8358fd1d58ea3accdfa777bc48cdb5a8fe0167f6b4b9b2d8a4f7722d2f44ba645182e0e329cd79280c7f29598d38d72351c36db2234c21b9ddba0f900",
+  "bob": "e0dc465e4e742d7781718d32d15085e12ea68f52493327759578d0480b07fd5ef64ad42abd628e098c920ef9243d6b32a9a076b95453d8a3283a01407def6a0e"
+ },
+ "ok": true,
+ "statement_hash": "ace88d6424ceb92bd3d8d796f09ef4a47b95d037f2645cc8a5bd1a1479a40a48",
+ "principal": "agent:e346l:primary-B-0:resume",
+ "revocation_epoch": 1795667373.7564824,
+ "not_after": 1795667436.6600494,
+ "approvers": [
+  "alice",
+  "bob"
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "{\n \"schema\": \"cain42.e332.verification.v1\",\n \"evolution\": \"E332\",\n \"checks\": 40,\n \"passed\": 40,\n \"failed\": [],\n \"verdict\": \"SEQUENTIAL_CERTIFICATE_SOUNDNESS_SUPPORTED\",\n \"merkle_root\": \"5f643838e13d39d6bb7ba4a76d1f3dc2237e34eeb2fdc8954419024d7a884431\"\n}",
+ "passed": true
+}

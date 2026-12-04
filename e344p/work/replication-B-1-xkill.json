@@ -1,0 +1,44 @@
+{
+ "decision": "REFUSE",
+ "denied": "REVOKED",
+ "anchor_summary": {
+  "accepted": false,
+  "denied": "REVOKED",
+  "tag": null,
+  "claimed": null,
+  "correct": null,
+  "labels": null,
+  "cert_rows": null,
+  "cert_size": null,
+  "cert_valid": null,
+  "attempts": null
+ },
+ "verify": {
+  "ok": false,
+  "denied": "NO_ANCHOR"
+ },
+ "buy": {
+  "k": 0,
+  "extra_labels": 0,
+  "stopped": "NO_ANCHOR",
+  "certs": []
+ },
+ "parity_key": "{\"anchor_accepted\":false,\"anchor_claimed\":null,\"buy\":[],\"cert_rows\":null,\"decision\":\"REFUSE\",\"verify_ok\":false}",
+ "executed": 0,
+ "read_attempts": 1,
+ "by_phase": {
+  "identify": 0,
+  "verify": 0,
+  "buy": 0
+ },
+ "permits": 0,
+ "unique_permits": 0,
+ "refusal_kinds": {
+  "REVOKED": 1
+ },
+ "token": null,
+ "budget_claims": null,
+ "budget_used": null,
+ "fence_signalled": false,
+ "still_authorized": false
+}

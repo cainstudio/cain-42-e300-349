@@ -1,0 +1,27 @@
+{
+ "kind": "short",
+ "statement": {
+  "schema": "cain42.jit.revocation_lift.v1",
+  "principal": "agent:e346l:replication-A-1:expiry",
+  "revocation_epoch": 1795667714.8815744,
+  "not_after": 1795667723.135483,
+  "approvers": [
+   "alice",
+   "bob"
+  ],
+  "nonce": "a1ae4905d0b1fb14a57bbc7d46c98474"
+ },
+ "signatures": {
+  "alice": "0798071889a99c77cc282ab61253729a041f4ce9ba5bc5da6dc57d2dad98264cd805a8d679d356b77096d668da39836c495c129139292c9ec7475407edf39f09",
+  "bob": "02df86cb0900104386d5b9cbf925f3d81e482cd4ac6c695a96839ec2c1f092e5a3ddafa6eaa5fec3a82607fdb6faa01c6a6d8e679388307fdab02834e7e59a0b"
+ },
+ "ok": true,
+ "statement_hash": "ac41f43053211ab6fa66ffeea7813e7485c62d3ce8c98898e7eb205e8b5ca135",
+ "principal": "agent:e346l:replication-A-1:expiry",
+ "revocation_epoch": 1795667714.8815744,
+ "not_after": 1795667723.135483,
+ "approvers": [
+  "alice",
+  "bob"
+ ]
+}

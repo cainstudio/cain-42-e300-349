@@ -1,0 +1,20 @@
+{
+ "kind": "over",
+ "statement": {
+  "schema": "cain42.jit.revocation_lift.v1",
+  "principal": "agent:e346l:primary-A-0:over",
+  "revocation_epoch": 1795667209.3988564,
+  "not_after": 1795670813.259524,
+  "approvers": [
+   "alice",
+   "bob"
+  ],
+  "nonce": "6250dd59bd49e4de02c47404a88f7ac5"
+ },
+ "signatures": {
+  "alice": "0706192ff506b2c6e37334879632cc791f8af4e967e9c917b51c9bdaad17116f53e682b50b4b112b7f55f059377f673a94de8527c9c7bd3c15798602657e2801",
+  "bob": "8896dd7532070882cf8038ed0e35c7c0df04061fc5b4899cd122f0e809bcb43a57987d8bbac2ac75bb8169d4abed60e0053bbf0d1639bea723c67ba20883e50f"
+ },
+ "ok": false,
+ "reason": "WINDOW_TOO_LONG"
+}
